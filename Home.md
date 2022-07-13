@@ -1,1 +1,1 @@
-Welcome to the AlienFinance.github.io wiki!
+Welcome to AlienFinance!
